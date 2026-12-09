@@ -1,0 +1,4 @@
+#Ignores the all files/folders in the root directory of the repository,
+# which should not tracked by Git. This is useful for ignoring temporary files, build artifacts, and other files that should not be included in the repository.
+
+.env
